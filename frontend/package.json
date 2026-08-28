@@ -1,0 +1,23 @@
+{
+  "name": "student-crud-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "axios": "^1.5.0",
+    "vue": "^3.4.4",
+    "vue-router": "^4.3.1",
+    "vuetify": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.1",
+    "sass": "^1.80.0",
+    "vite": "^5.4.1",
+    "vite-plugin-vuetify": "^2.1.3"
+  }
+}
